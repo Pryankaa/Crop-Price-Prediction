@@ -1,0 +1,1001 @@
+Sl no ,District name,Market name,Commodity,Variety,Grade,Min price,Max price,Modal price,Price date
+1,Mehsana,Bechraji,potato,hybrid,FAQ,806,2323,889,15/04/2020
+2,Baroda,Unjha,potato,local,FAQ,1893,1062,2231,1/1/2020
+3,Mehsana,Vadnagar,potato,local,FAQ,2253,1911,1247,30/07/2020
+4,Mehsana,Tarapur,potato,local,FAQ,2379,1475,987,25/12/2020
+5,Mehsana,Tarapur,potato,local,FAQ,2178,832,1120,15/04/2020
+6,Baroda,Tarapur,potato,hybrid,FAQ,2293,2133,2045,25/12/2020
+7,Mehsana,Vadnagar,potato,hybrid,FAQ,1205,1190,1870,1/1/2020
+8,Mehsana,Chhota udaypur,potato,local,FAQ,2068,2370,917,30/07/2020
+9,Mehsana,Vadnagar,potato,hybrid,FAQ,1133,925,1899,30/07/2020
+10,Baroda,Tarapur,potato,hybrid,FAQ,1256,2438,2047,30/07/2020
+11,Baroda,Unjha,potato,local,FAQ,1192,1278,1341,15/04/2020
+12,Mehsana,Vadnagar,potato,local,FAQ,1206,2111,1406,15/04/2020
+13,Mehsana,Vadnagar,potato,hybrid,FAQ,2131,2011,1224,25/12/2020
+14,Baroda,Chhota udaypur,potato,hybrid,FAQ,2055,1801,888,30/07/2020
+15,Mehsana,Unjha,potato,local,FAQ,2483,1193,1885,1/1/2020
+16,Baroda,Vadnagar,potato,hybrid,FAQ,1052,832,2057,10/10/2020
+17,Baroda,Tarapur,potato,hybrid,FAQ,2433,855,1225,1/1/2020
+18,Baroda,Unjha,potato,local,FAQ,863,1175,1360,1/1/2020
+19,Baroda,Vadnagar,potato,hybrid,FAQ,2360,1841,981,15/04/2020
+20,Mehsana,Vadnagar,potato,local,FAQ,2021,1002,1475,30/07/2020
+21,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2130,2290,1899,25/12/2020
+22,Mehsana,Tarapur,potato,local,FAQ,1277,2119,1189,1/1/2020
+23,Mehsana,Chhota udaypur,potato,hybrid,FAQ,966,1036,1366,15/04/2020
+24,Baroda,Bechraji,potato,hybrid,FAQ,2431,1169,1157,10/10/2020
+25,Baroda,Chhota udaypur,potato,local,FAQ,1841,2403,1886,10/10/2020
+26,Baroda,Bechraji,potato,local,FAQ,2334,2386,908,15/04/2020
+27,Mehsana,Unjha,potato,local,FAQ,1467,2237,805,10/10/2020
+28,Mehsana,Chhota udaypur,potato,local,FAQ,2329,1020,1381,10/10/2020
+29,Mehsana,Tarapur,potato,hybrid,FAQ,2201,1793,1623,30/07/2020
+30,Baroda,Unjha,potato,local,FAQ,2079,822,1545,10/10/2020
+31,Mehsana,Vadnagar,potato,local,FAQ,1702,1955,1602,30/07/2020
+32,Mehsana,Unjha,potato,hybrid,FAQ,2331,1038,2361,15/04/2020
+33,Baroda,Tarapur,potato,local,FAQ,876,1471,1532,15/04/2020
+34,Mehsana,Unjha,potato,local,FAQ,870,980,2091,30/07/2020
+35,Mehsana,Bechraji,potato,local,FAQ,2142,1711,1216,30/07/2020
+36,Baroda,Unjha,potato,local,FAQ,1704,1327,1007,15/04/2020
+37,Baroda,Unjha,potato,hybrid,FAQ,1772,1841,2045,10/10/2020
+38,Baroda,Chhota udaypur,potato,local,FAQ,2434,2363,1673,10/10/2020
+39,Mehsana,Bechraji,potato,local,FAQ,1826,1564,1788,10/10/2020
+40,Mehsana,Tarapur,potato,hybrid,FAQ,857,2440,1527,15/04/2020
+41,Mehsana,Bechraji,potato,local,FAQ,808,1752,1816,25/12/2020
+42,Mehsana,Vadnagar,potato,hybrid,FAQ,1050,1822,1807,15/04/2020
+43,Mehsana,Chhota udaypur,potato,local,FAQ,870,915,1612,15/04/2020
+44,Mehsana,Vadnagar,potato,local,FAQ,1618,1218,2445,1/1/2020
+45,Baroda,Chhota udaypur,potato,hybrid,FAQ,868,1316,1856,25/12/2020
+46,Baroda,Chhota udaypur,potato,hybrid,FAQ,1948,1750,2497,25/12/2020
+47,Baroda,Bechraji,potato,local,FAQ,956,2172,1577,30/07/2020
+48,Mehsana,Tarapur,potato,hybrid,FAQ,2340,800,1854,10/10/2020
+49,Baroda,Vadnagar,potato,local,FAQ,2427,2396,1815,25/12/2020
+50,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2044,1332,1809,1/1/2020
+51,Baroda,Tarapur,potato,local,FAQ,1031,1944,2165,10/10/2020
+52,Baroda,Unjha,potato,local,FAQ,1401,1752,990,1/1/2020
+53,Mehsana,Vadnagar,potato,local,FAQ,1092,1122,1654,25/12/2020
+54,Baroda,Vadnagar,potato,hybrid,FAQ,1040,1706,1824,10/10/2020
+55,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1205,2161,2207,30/07/2020
+56,Baroda,Tarapur,potato,hybrid,FAQ,1107,1882,2105,15/04/2020
+57,Baroda,Tarapur,potato,local,FAQ,1819,1242,1509,30/07/2020
+58,Baroda,Unjha,potato,local,FAQ,2463,2280,1502,30/07/2020
+59,Baroda,Bechraji,potato,local,FAQ,2152,2313,2310,25/12/2020
+60,Baroda,Unjha,potato,local,FAQ,805,1327,2065,10/10/2020
+61,Mehsana,Vadnagar,potato,local,FAQ,853,2415,885,10/10/2020
+62,Baroda,Vadnagar,potato,local,FAQ,2258,1192,903,25/12/2020
+63,Baroda,Vadnagar,potato,local,FAQ,1963,1481,1278,1/1/2020
+64,Mehsana,Bechraji,potato,hybrid,FAQ,1113,1027,1236,25/12/2020
+65,Baroda,Unjha,potato,hybrid,FAQ,1713,1853,1104,25/12/2020
+66,Mehsana,Unjha,potato,hybrid,FAQ,2218,1982,1317,30/07/2020
+67,Mehsana,Tarapur,potato,local,FAQ,1868,1666,2183,25/12/2020
+68,Mehsana,Bechraji,potato,local,FAQ,2189,2213,1926,30/07/2020
+69,Baroda,Tarapur,potato,local,FAQ,933,1537,2244,10/10/2020
+70,Baroda,Chhota udaypur,potato,local,FAQ,1828,893,1614,1/1/2020
+71,Baroda,Unjha,potato,hybrid,FAQ,1427,1375,1913,30/07/2020
+72,Mehsana,Vadnagar,potato,local,FAQ,2105,1696,1742,15/04/2020
+73,Baroda,Chhota udaypur,potato,hybrid,FAQ,1928,1868,1396,30/07/2020
+74,Baroda,Bechraji,potato,local,FAQ,1174,1059,1148,30/07/2020
+75,Baroda,Unjha,potato,local,FAQ,1327,2190,841,1/1/2020
+76,Mehsana,Bechraji,potato,hybrid,FAQ,1905,2057,1929,1/1/2020
+77,Mehsana,Vadnagar,potato,hybrid,FAQ,2467,1976,1279,30/07/2020
+78,Mehsana,Tarapur,potato,local,FAQ,1884,1325,1293,30/07/2020
+79,Baroda,Unjha,potato,hybrid,FAQ,2442,2122,1480,10/10/2020
+80,Mehsana,Vadnagar,potato,local,FAQ,2287,1822,2077,15/04/2020
+81,Baroda,Bechraji,potato,local,FAQ,2413,2436,2087,1/1/2020
+82,Mehsana,Tarapur,potato,local,FAQ,2492,1814,2338,10/10/2020
+83,Mehsana,Unjha,potato,hybrid,FAQ,2211,2416,1784,30/07/2020
+84,Mehsana,Bechraji,potato,hybrid,FAQ,1706,1748,1358,10/10/2020
+85,Baroda,Chhota udaypur,potato,local,FAQ,2167,1937,2133,1/1/2020
+86,Mehsana,Bechraji,potato,local,FAQ,1323,1116,1842,25/12/2020
+87,Baroda,Chhota udaypur,potato,local,FAQ,1985,2088,2426,25/12/2020
+88,Mehsana,Unjha,potato,local,FAQ,1675,968,2341,15/04/2020
+89,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1330,1953,1262,15/04/2020
+90,Baroda,Vadnagar,potato,local,FAQ,1085,1317,1905,10/10/2020
+91,Baroda,Vadnagar,potato,local,FAQ,2348,2349,1859,25/12/2020
+92,Baroda,Tarapur,potato,hybrid,FAQ,2346,2278,1449,30/07/2020
+93,Baroda,Tarapur,potato,hybrid,FAQ,1443,2072,1469,30/07/2020
+94,Baroda,Bechraji,potato,hybrid,FAQ,1678,1241,1381,15/04/2020
+95,Baroda,Tarapur,potato,local,FAQ,1521,808,1998,15/04/2020
+96,Baroda,Vadnagar,potato,local,FAQ,2352,1947,2435,25/12/2020
+97,Mehsana,Unjha,potato,hybrid,FAQ,1460,1814,1277,30/07/2020
+98,Baroda,Tarapur,potato,hybrid,FAQ,2466,2004,1771,15/04/2020
+99,Mehsana,Vadnagar,potato,local,FAQ,1971,1363,1731,30/07/2020
+100,Mehsana,Chhota udaypur,potato,local,FAQ,1865,2442,1036,15/04/2020
+101,Baroda,Chhota udaypur,potato,local,FAQ,1244,2400,1633,1/1/2020
+102,Mehsana,Bechraji,potato,local,FAQ,2198,1462,1863,10/10/2020
+103,Baroda,Bechraji,potato,hybrid,FAQ,1642,1855,1121,15/04/2020
+104,Baroda,Chhota udaypur,potato,local,FAQ,1653,2028,1614,15/04/2020
+105,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1852,2241,2098,1/1/2020
+106,Baroda,Chhota udaypur,potato,local,FAQ,1400,923,2105,10/10/2020
+107,Mehsana,Unjha,potato,hybrid,FAQ,873,940,2223,25/12/2020
+108,Baroda,Tarapur,potato,hybrid,FAQ,1901,1207,837,10/10/2020
+109,Baroda,Bechraji,potato,local,FAQ,2459,2262,1486,10/10/2020
+110,Mehsana,Tarapur,potato,local,FAQ,1419,1426,2144,1/1/2020
+111,Baroda,Unjha,potato,local,FAQ,1672,2435,807,30/07/2020
+112,Mehsana,Chhota udaypur,potato,local,FAQ,1642,1541,2189,10/10/2020
+113,Mehsana,Tarapur,potato,hybrid,FAQ,819,1236,1572,10/10/2020
+114,Mehsana,Bechraji,potato,hybrid,FAQ,1179,1220,995,15/04/2020
+115,Baroda,Unjha,potato,hybrid,FAQ,2373,1312,1587,30/07/2020
+116,Baroda,Unjha,potato,local,FAQ,1721,2200,1914,10/10/2020
+117,Mehsana,Chhota udaypur,potato,local,FAQ,1287,2107,1256,15/04/2020
+118,Mehsana,Chhota udaypur,potato,local,FAQ,1152,1582,2373,1/1/2020
+119,Mehsana,Unjha,potato,hybrid,FAQ,1559,1487,2027,1/1/2020
+120,Mehsana,Chhota udaypur,potato,hybrid,FAQ,924,2029,2160,15/04/2020
+121,Baroda,Unjha,potato,hybrid,FAQ,1388,1290,1943,10/10/2020
+122,Baroda,Tarapur,potato,hybrid,FAQ,1163,822,1531,15/04/2020
+123,Baroda,Tarapur,potato,hybrid,FAQ,1122,2401,1751,25/12/2020
+124,Mehsana,Chhota udaypur,potato,local,FAQ,1458,1044,1504,25/12/2020
+125,Mehsana,Chhota udaypur,potato,local,FAQ,2206,1570,1586,25/12/2020
+126,Mehsana,Chhota udaypur,potato,local,FAQ,812,1603,1428,15/04/2020
+127,Baroda,Chhota udaypur,potato,hybrid,FAQ,1152,1178,1823,1/1/2020
+128,Baroda,Tarapur,potato,hybrid,FAQ,1358,1319,1408,25/12/2020
+129,Baroda,Unjha,potato,local,FAQ,1908,1826,2094,10/10/2020
+130,Mehsana,Vadnagar,potato,hybrid,FAQ,1965,2458,1906,30/07/2020
+131,Baroda,Bechraji,potato,local,FAQ,1841,2449,1147,15/04/2020
+132,Baroda,Unjha,potato,hybrid,FAQ,1963,2375,1408,25/12/2020
+133,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2000,1405,1657,1/1/2020
+134,Mehsana,Vadnagar,potato,hybrid,FAQ,892,2307,2291,1/1/2020
+135,Mehsana,Vadnagar,potato,hybrid,FAQ,2182,2072,1995,15/04/2020
+136,Mehsana,Unjha,potato,local,FAQ,1770,2449,2350,1/1/2020
+137,Baroda,Vadnagar,potato,hybrid,FAQ,2058,1151,2397,15/04/2020
+138,Baroda,Chhota udaypur,potato,hybrid,FAQ,2283,945,809,25/12/2020
+139,Mehsana,Vadnagar,potato,local,FAQ,1284,1826,2082,30/07/2020
+140,Baroda,Tarapur,potato,local,FAQ,989,2464,1549,1/1/2020
+141,Baroda,Tarapur,potato,hybrid,FAQ,1826,2247,1824,1/1/2020
+142,Mehsana,Bechraji,potato,hybrid,FAQ,1927,1988,1972,25/12/2020
+143,Baroda,Unjha,potato,local,FAQ,893,1572,870,10/10/2020
+144,Mehsana,Tarapur,potato,hybrid,FAQ,1241,1462,1393,25/12/2020
+145,Baroda,Tarapur,potato,hybrid,FAQ,1917,2441,1574,25/12/2020
+146,Baroda,Vadnagar,potato,hybrid,FAQ,1349,1410,874,1/1/2020
+147,Baroda,Unjha,potato,hybrid,FAQ,1149,2100,1524,15/04/2020
+148,Baroda,Vadnagar,potato,local,FAQ,925,2463,1703,1/1/2020
+149,Mehsana,Bechraji,potato,hybrid,FAQ,1474,1370,1007,30/07/2020
+150,Baroda,Bechraji,potato,hybrid,FAQ,1502,1875,1599,30/07/2020
+151,Baroda,Chhota udaypur,potato,local,FAQ,1931,1696,2381,10/10/2020
+152,Baroda,Unjha,potato,local,FAQ,928,1825,908,10/10/2020
+153,Baroda,Vadnagar,potato,hybrid,FAQ,1463,1172,1869,15/04/2020
+154,Mehsana,Bechraji,potato,local,FAQ,2464,2483,1892,1/1/2020
+155,Mehsana,Bechraji,potato,local,FAQ,1003,904,2032,25/12/2020
+156,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1110,1383,2189,30/07/2020
+157,Baroda,Unjha,potato,hybrid,FAQ,1059,1682,1181,10/10/2020
+158,Mehsana,Unjha,potato,local,FAQ,2297,1409,2102,30/07/2020
+159,Mehsana,Chhota udaypur,potato,local,FAQ,1325,2134,1674,30/07/2020
+160,Mehsana,Unjha,potato,hybrid,FAQ,1578,1247,1496,15/04/2020
+161,Mehsana,Vadnagar,potato,local,FAQ,1108,960,1474,1/1/2020
+162,Baroda,Unjha,potato,hybrid,FAQ,1009,1969,1333,25/12/2020
+163,Baroda,Tarapur,potato,local,FAQ,1724,1407,1786,10/10/2020
+164,Mehsana,Tarapur,potato,hybrid,FAQ,2053,962,2226,25/12/2020
+165,Mehsana,Bechraji,potato,local,FAQ,1686,2279,1624,25/12/2020
+166,Mehsana,Vadnagar,potato,hybrid,FAQ,1537,1368,1712,25/12/2020
+167,Mehsana,Tarapur,potato,hybrid,FAQ,1249,1486,1010,15/04/2020
+168,Mehsana,Vadnagar,potato,local,FAQ,1379,1679,1913,15/04/2020
+169,Mehsana,Unjha,potato,hybrid,FAQ,1986,1085,1034,1/1/2020
+170,Baroda,Chhota udaypur,potato,local,FAQ,1741,2299,1066,10/10/2020
+171,Baroda,Chhota udaypur,potato,hybrid,FAQ,2143,1656,2086,25/12/2020
+172,Baroda,Bechraji,potato,hybrid,FAQ,1385,1900,2496,1/1/2020
+173,Baroda,Tarapur,potato,local,FAQ,1427,1688,2415,25/12/2020
+174,Baroda,Tarapur,potato,local,FAQ,1015,813,2325,10/10/2020
+175,Mehsana,Unjha,potato,hybrid,FAQ,2464,1730,1715,30/07/2020
+176,Baroda,Chhota udaypur,potato,local,FAQ,2133,2003,1812,1/1/2020
+177,Baroda,Tarapur,potato,hybrid,FAQ,1437,2194,1368,15/04/2020
+178,Baroda,Tarapur,potato,hybrid,FAQ,1783,2196,1300,1/1/2020
+179,Mehsana,Vadnagar,potato,local,FAQ,2461,1369,2409,1/1/2020
+180,Mehsana,Vadnagar,potato,hybrid,FAQ,1992,2123,855,15/04/2020
+181,Mehsana,Unjha,potato,hybrid,FAQ,1474,1550,908,25/12/2020
+182,Mehsana,Bechraji,potato,hybrid,FAQ,990,2486,861,30/07/2020
+183,Baroda,Vadnagar,potato,local,FAQ,2420,1059,2462,30/07/2020
+184,Baroda,Bechraji,potato,hybrid,FAQ,1446,1507,2150,30/07/2020
+185,Mehsana,Chhota udaypur,potato,local,FAQ,1120,2013,2106,1/1/2020
+186,Mehsana,Vadnagar,potato,local,FAQ,1371,2431,1768,1/1/2020
+187,Baroda,Chhota udaypur,potato,local,FAQ,846,907,2179,15/04/2020
+188,Baroda,Bechraji,potato,local,FAQ,1654,1915,1730,10/10/2020
+189,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1856,1433,2477,1/1/2020
+190,Baroda,Unjha,potato,local,FAQ,1993,931,1868,25/12/2020
+191,Baroda,Vadnagar,potato,local,FAQ,2246,1270,1077,1/1/2020
+192,Baroda,Vadnagar,potato,local,FAQ,1346,1807,2130,10/10/2020
+193,Mehsana,Unjha,potato,local,FAQ,2018,2137,1815,30/07/2020
+194,Baroda,Tarapur,potato,local,FAQ,1597,1055,1715,1/1/2020
+195,Mehsana,Unjha,potato,hybrid,FAQ,2331,1963,1973,15/04/2020
+196,Baroda,Chhota udaypur,potato,hybrid,FAQ,1999,2091,1674,25/12/2020
+197,Mehsana,Bechraji,potato,hybrid,FAQ,1717,1429,1218,30/07/2020
+198,Mehsana,Unjha,potato,local,FAQ,1529,2287,1370,1/1/2020
+199,Baroda,Unjha,potato,local,FAQ,1994,1746,1411,10/10/2020
+200,Baroda,Bechraji,potato,local,FAQ,932,2050,1193,1/1/2020
+201,Baroda,Unjha,potato,local,FAQ,2242,2430,2413,25/12/2020
+202,Baroda,Bechraji,potato,hybrid,FAQ,1627,1533,915,1/1/2020
+203,Mehsana,Unjha,potato,hybrid,FAQ,1506,1406,1232,1/1/2020
+204,Mehsana,Chhota udaypur,potato,local,FAQ,1125,2427,1496,15/04/2020
+205,Baroda,Vadnagar,potato,hybrid,FAQ,1386,1979,2248,25/12/2020
+206,Mehsana,Unjha,potato,hybrid,FAQ,1694,883,1678,30/07/2020
+207,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2259,1101,2116,30/07/2020
+208,Mehsana,Tarapur,potato,hybrid,FAQ,2242,1953,2283,30/07/2020
+209,Baroda,Chhota udaypur,potato,hybrid,FAQ,2062,2145,1402,10/10/2020
+210,Baroda,Unjha,potato,hybrid,FAQ,1203,1318,2270,15/04/2020
+211,Baroda,Chhota udaypur,potato,local,FAQ,2194,2427,1473,30/07/2020
+212,Mehsana,Tarapur,potato,hybrid,FAQ,2371,832,2392,1/1/2020
+213,Mehsana,Tarapur,potato,local,FAQ,1128,1755,1502,15/04/2020
+214,Baroda,Bechraji,potato,local,FAQ,2411,1320,1797,10/10/2020
+215,Baroda,Bechraji,potato,hybrid,FAQ,1827,1784,959,1/1/2020
+216,Mehsana,Tarapur,potato,local,FAQ,1883,1934,1257,25/12/2020
+217,Mehsana,Tarapur,potato,local,FAQ,1216,2213,2013,25/12/2020
+218,Mehsana,Chhota udaypur,potato,local,FAQ,2015,2464,930,25/12/2020
+219,Mehsana,Unjha,potato,hybrid,FAQ,876,1444,908,15/04/2020
+220,Mehsana,Unjha,potato,local,FAQ,1640,1377,2228,15/04/2020
+221,Baroda,Vadnagar,potato,local,FAQ,994,1797,2415,25/12/2020
+222,Mehsana,Bechraji,potato,hybrid,FAQ,2497,1457,2316,30/07/2020
+223,Baroda,Bechraji,potato,hybrid,FAQ,1387,917,1998,10/10/2020
+224,Baroda,Tarapur,potato,local,FAQ,937,1637,827,25/12/2020
+225,Mehsana,Bechraji,potato,local,FAQ,1161,1547,1206,25/12/2020
+226,Baroda,Tarapur,potato,local,FAQ,1310,2359,1962,25/12/2020
+227,Mehsana,Chhota udaypur,potato,local,FAQ,2072,2227,1395,10/10/2020
+228,Mehsana,Vadnagar,potato,hybrid,FAQ,2055,946,1555,1/1/2020
+229,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2173,1432,947,25/12/2020
+230,Baroda,Unjha,potato,hybrid,FAQ,1870,2483,1125,30/07/2020
+231,Mehsana,Unjha,potato,local,FAQ,2057,1193,2058,30/07/2020
+232,Mehsana,Vadnagar,potato,local,FAQ,907,1201,1433,15/04/2020
+233,Mehsana,Unjha,potato,hybrid,FAQ,1379,1584,2125,10/10/2020
+234,Baroda,Chhota udaypur,potato,local,FAQ,980,2105,2057,10/10/2020
+235,Baroda,Unjha,potato,hybrid,FAQ,831,2204,1890,10/10/2020
+236,Baroda,Chhota udaypur,potato,local,FAQ,949,1982,2011,15/04/2020
+237,Mehsana,Bechraji,potato,local,FAQ,1259,2033,1829,15/04/2020
+238,Baroda,Vadnagar,potato,hybrid,FAQ,1645,2073,1870,10/10/2020
+239,Mehsana,Bechraji,potato,local,FAQ,2312,1424,1648,15/04/2020
+240,Mehsana,Unjha,potato,local,FAQ,2218,1660,1929,1/1/2020
+241,Mehsana,Bechraji,potato,hybrid,FAQ,2322,1949,1277,15/04/2020
+242,Mehsana,Tarapur,potato,hybrid,FAQ,957,2341,1680,25/12/2020
+243,Mehsana,Tarapur,potato,hybrid,FAQ,895,2374,965,10/10/2020
+244,Baroda,Unjha,potato,local,FAQ,1470,1886,1008,10/10/2020
+245,Baroda,Tarapur,potato,hybrid,FAQ,2426,1514,2206,1/1/2020
+246,Baroda,Chhota udaypur,potato,hybrid,FAQ,1201,2320,2157,10/10/2020
+247,Mehsana,Unjha,potato,hybrid,FAQ,1537,1788,2159,15/04/2020
+248,Mehsana,Vadnagar,potato,hybrid,FAQ,1550,1672,1916,30/07/2020
+249,Baroda,Chhota udaypur,potato,hybrid,FAQ,2421,2249,1634,10/10/2020
+250,Baroda,Vadnagar,potato,local,FAQ,1584,1507,1393,15/04/2020
+251,Baroda,Bechraji,potato,local,FAQ,1730,1862,2265,1/1/2020
+252,Baroda,Bechraji,potato,hybrid,FAQ,2248,1949,914,10/10/2020
+253,Mehsana,Bechraji,potato,local,FAQ,1249,1037,1368,10/10/2020
+254,Mehsana,Tarapur,potato,local,FAQ,1730,888,2140,25/12/2020
+255,Mehsana,Bechraji,potato,hybrid,FAQ,1944,1529,1826,10/10/2020
+256,Baroda,Bechraji,potato,local,FAQ,1491,1352,2322,15/04/2020
+257,Baroda,Bechraji,potato,hybrid,FAQ,2188,1569,1712,30/07/2020
+258,Mehsana,Vadnagar,potato,hybrid,FAQ,2026,1940,2272,10/10/2020
+259,Mehsana,Bechraji,potato,local,FAQ,2148,1029,2334,30/07/2020
+260,Mehsana,Unjha,potato,hybrid,FAQ,841,1253,2253,30/07/2020
+261,Mehsana,Bechraji,potato,hybrid,FAQ,2168,1485,2205,1/1/2020
+262,Baroda,Tarapur,potato,local,FAQ,858,1897,2168,15/04/2020
+263,Mehsana,Tarapur,potato,hybrid,FAQ,1340,2337,823,30/07/2020
+264,Mehsana,Vadnagar,potato,local,FAQ,2324,2234,1585,15/04/2020
+265,Baroda,Bechraji,potato,local,FAQ,1926,988,1047,15/04/2020
+266,Mehsana,Tarapur,potato,hybrid,FAQ,2063,2280,1358,15/04/2020
+267,Baroda,Tarapur,potato,hybrid,FAQ,1789,1834,2450,25/12/2020
+268,Baroda,Vadnagar,potato,hybrid,FAQ,932,2172,1433,15/04/2020
+269,Baroda,Chhota udaypur,potato,hybrid,FAQ,1429,2336,1017,1/1/2020
+270,Baroda,Vadnagar,potato,local,FAQ,1945,2304,2235,25/12/2020
+271,Baroda,Unjha,potato,local,FAQ,977,2382,1137,1/1/2020
+272,Mehsana,Tarapur,potato,hybrid,FAQ,2172,2107,1981,30/07/2020
+273,Baroda,Chhota udaypur,potato,hybrid,FAQ,2355,1461,1773,10/10/2020
+274,Baroda,Chhota udaypur,potato,local,FAQ,1527,1145,1758,30/07/2020
+275,Mehsana,Bechraji,potato,hybrid,FAQ,2414,1521,1586,10/10/2020
+276,Baroda,Bechraji,potato,hybrid,FAQ,1708,1799,1137,30/07/2020
+277,Mehsana,Bechraji,potato,hybrid,FAQ,1416,1632,916,30/07/2020
+278,Baroda,Tarapur,potato,hybrid,FAQ,1538,2469,1343,1/1/2020
+279,Baroda,Unjha,potato,hybrid,FAQ,1620,1231,883,15/04/2020
+280,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1458,1232,1682,10/10/2020
+281,Mehsana,Vadnagar,potato,hybrid,FAQ,1939,1788,1383,30/07/2020
+282,Baroda,Unjha,potato,hybrid,FAQ,2492,1248,1582,30/07/2020
+283,Baroda,Unjha,potato,hybrid,FAQ,951,1163,2235,25/12/2020
+284,Baroda,Chhota udaypur,potato,hybrid,FAQ,2049,2410,1113,10/10/2020
+285,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1637,1195,1484,10/10/2020
+286,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2339,1113,1761,30/07/2020
+287,Mehsana,Bechraji,potato,hybrid,FAQ,2341,1545,1783,1/1/2020
+288,Baroda,Tarapur,potato,local,FAQ,1961,1856,946,25/12/2020
+289,Mehsana,Bechraji,potato,local,FAQ,918,828,1124,10/10/2020
+290,Baroda,Unjha,potato,hybrid,FAQ,2067,2201,960,30/07/2020
+291,Baroda,Chhota udaypur,potato,local,FAQ,1999,966,1564,25/12/2020
+292,Mehsana,Unjha,potato,hybrid,FAQ,854,2163,1345,15/04/2020
+293,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1516,988,1685,25/12/2020
+294,Baroda,Vadnagar,potato,hybrid,FAQ,2309,1378,2354,10/10/2020
+295,Mehsana,Vadnagar,potato,local,FAQ,1569,1911,1695,1/1/2020
+296,Baroda,Chhota udaypur,potato,local,FAQ,2231,2345,2200,30/07/2020
+297,Baroda,Tarapur,potato,local,FAQ,2060,1746,2360,10/10/2020
+298,Baroda,Unjha,potato,local,FAQ,1309,2201,2160,15/04/2020
+299,Mehsana,Unjha,potato,local,FAQ,1278,1103,2063,10/10/2020
+300,Mehsana,Bechraji,potato,hybrid,FAQ,868,1311,1973,1/1/2020
+301,Mehsana,Vadnagar,potato,local,FAQ,2143,1815,2167,30/07/2020
+302,Baroda,Chhota udaypur,potato,local,FAQ,2432,2286,2115,10/10/2020
+303,Mehsana,Bechraji,potato,local,FAQ,1895,809,2179,30/07/2020
+304,Baroda,Vadnagar,potato,local,FAQ,869,1481,2055,15/04/2020
+305,Baroda,Bechraji,potato,local,FAQ,2487,1670,2364,30/07/2020
+306,Baroda,Tarapur,potato,hybrid,FAQ,1185,2494,2183,25/12/2020
+307,Baroda,Vadnagar,potato,local,FAQ,1805,2167,1371,15/04/2020
+308,Baroda,Vadnagar,potato,hybrid,FAQ,1238,1263,2275,15/04/2020
+309,Baroda,Unjha,potato,local,FAQ,1655,1461,2255,10/10/2020
+310,Baroda,Chhota udaypur,potato,local,FAQ,993,1595,1049,15/04/2020
+311,Baroda,Bechraji,potato,local,FAQ,1845,1848,2362,1/1/2020
+312,Mehsana,Unjha,potato,hybrid,FAQ,1151,2282,1284,30/07/2020
+313,Baroda,Tarapur,potato,hybrid,FAQ,1744,1031,1997,25/12/2020
+314,Baroda,Bechraji,potato,hybrid,FAQ,2404,2213,1136,15/04/2020
+315,Baroda,Bechraji,potato,local,FAQ,1667,2484,1645,15/04/2020
+316,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1961,2429,947,15/04/2020
+317,Mehsana,Vadnagar,potato,hybrid,FAQ,2052,2201,1930,30/07/2020
+318,Mehsana,Vadnagar,potato,local,FAQ,2177,1430,1938,10/10/2020
+319,Mehsana,Vadnagar,potato,hybrid,FAQ,2405,1013,1903,10/10/2020
+320,Baroda,Chhota udaypur,potato,local,FAQ,2500,1016,1716,25/12/2020
+321,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2026,997,2342,15/04/2020
+322,Mehsana,Unjha,potato,hybrid,FAQ,1420,2208,2074,25/12/2020
+323,Mehsana,Chhota udaypur,potato,local,FAQ,1881,2373,1856,15/04/2020
+324,Baroda,Chhota udaypur,potato,hybrid,FAQ,810,1768,2264,30/07/2020
+325,Mehsana,Unjha,potato,hybrid,FAQ,1789,1489,1632,15/04/2020
+326,Baroda,Chhota udaypur,potato,local,FAQ,1819,2050,2081,10/10/2020
+327,Mehsana,Vadnagar,potato,local,FAQ,2144,1945,1860,1/1/2020
+328,Baroda,Unjha,potato,hybrid,FAQ,1044,1523,1971,30/07/2020
+329,Baroda,Chhota udaypur,potato,hybrid,FAQ,1462,1335,1864,10/10/2020
+330,Mehsana,Tarapur,potato,local,FAQ,2199,1108,805,25/12/2020
+331,Mehsana,Unjha,potato,local,FAQ,2260,1705,2216,1/1/2020
+332,Mehsana,Bechraji,potato,local,FAQ,2200,2321,1341,10/10/2020
+333,Baroda,Chhota udaypur,potato,hybrid,FAQ,1224,1248,1469,10/10/2020
+334,Mehsana,Vadnagar,potato,local,FAQ,1086,991,2320,1/1/2020
+335,Mehsana,Bechraji,potato,hybrid,FAQ,1569,2447,2211,30/07/2020
+336,Baroda,Vadnagar,potato,local,FAQ,1998,2368,2211,30/07/2020
+337,Baroda,Chhota udaypur,potato,local,FAQ,2044,848,968,15/04/2020
+338,Baroda,Chhota udaypur,potato,hybrid,FAQ,1207,2289,1084,1/1/2020
+339,Baroda,Tarapur,potato,hybrid,FAQ,914,2439,2085,1/1/2020
+340,Mehsana,Vadnagar,potato,local,FAQ,1826,2350,1239,25/12/2020
+341,Baroda,Unjha,potato,local,FAQ,1648,1661,854,30/07/2020
+342,Mehsana,Bechraji,potato,local,FAQ,1892,1668,1537,1/1/2020
+343,Baroda,Bechraji,potato,local,FAQ,2321,1506,1249,30/07/2020
+344,Baroda,Unjha,potato,local,FAQ,1835,1102,1479,1/1/2020
+345,Mehsana,Tarapur,potato,local,FAQ,1820,2101,1853,15/04/2020
+346,Baroda,Chhota udaypur,potato,local,FAQ,1905,2255,900,25/12/2020
+347,Mehsana,Tarapur,potato,local,FAQ,1517,1387,912,10/10/2020
+348,Mehsana,Tarapur,potato,local,FAQ,1906,1237,1314,1/1/2020
+349,Mehsana,Bechraji,potato,hybrid,FAQ,1688,2446,903,30/07/2020
+350,Mehsana,Bechraji,potato,local,FAQ,930,1694,2405,10/10/2020
+351,Mehsana,Unjha,potato,hybrid,FAQ,1756,1015,2379,10/10/2020
+352,Mehsana,Vadnagar,potato,hybrid,FAQ,2388,1439,1019,25/12/2020
+353,Baroda,Tarapur,potato,local,FAQ,2450,1535,1946,1/1/2020
+354,Baroda,Vadnagar,potato,hybrid,FAQ,1411,1327,1561,15/04/2020
+355,Baroda,Tarapur,potato,hybrid,FAQ,2125,2403,1863,10/10/2020
+356,Mehsana,Tarapur,potato,hybrid,FAQ,1153,2313,1630,15/04/2020
+357,Mehsana,Unjha,potato,hybrid,FAQ,1311,2070,1573,1/1/2020
+358,Baroda,Vadnagar,potato,local,FAQ,1793,1359,1984,15/04/2020
+359,Mehsana,Bechraji,potato,local,FAQ,1432,1320,1835,15/04/2020
+360,Baroda,Tarapur,potato,hybrid,FAQ,2072,2482,812,30/07/2020
+361,Baroda,Unjha,potato,local,FAQ,968,2482,924,10/10/2020
+362,Mehsana,Chhota udaypur,potato,local,FAQ,897,1947,893,10/10/2020
+363,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1324,2081,1298,1/1/2020
+364,Mehsana,Unjha,potato,hybrid,FAQ,1869,2149,890,15/04/2020
+365,Mehsana,Vadnagar,potato,local,FAQ,1353,1076,817,25/12/2020
+366,Mehsana,Bechraji,potato,hybrid,FAQ,2291,2036,1809,10/10/2020
+367,Mehsana,Bechraji,potato,hybrid,FAQ,1742,1123,1056,1/1/2020
+368,Mehsana,Bechraji,potato,hybrid,FAQ,2081,2004,2475,30/07/2020
+369,Mehsana,Unjha,potato,hybrid,FAQ,1560,1707,2040,25/12/2020
+370,Baroda,Bechraji,potato,local,FAQ,1534,2446,1670,15/04/2020
+371,Mehsana,Chhota udaypur,potato,local,FAQ,1629,2187,1016,30/07/2020
+372,Mehsana,Tarapur,potato,hybrid,FAQ,1012,1500,844,25/12/2020
+373,Baroda,Vadnagar,potato,hybrid,FAQ,2133,1054,1075,30/07/2020
+374,Baroda,Unjha,potato,local,FAQ,2484,2038,1173,10/10/2020
+375,Mehsana,Chhota udaypur,potato,local,FAQ,1425,1115,2021,1/1/2020
+376,Baroda,Chhota udaypur,potato,local,FAQ,989,1048,1497,30/07/2020
+377,Mehsana,Unjha,potato,local,FAQ,1298,2129,968,1/1/2020
+378,Baroda,Bechraji,potato,local,FAQ,2268,2222,963,30/07/2020
+379,Mehsana,Chhota udaypur,potato,local,FAQ,2280,1112,1979,15/04/2020
+380,Mehsana,Vadnagar,potato,local,FAQ,1969,1103,1391,15/04/2020
+381,Mehsana,Bechraji,potato,local,FAQ,1339,2432,1739,15/04/2020
+382,Mehsana,Unjha,potato,local,FAQ,1583,932,972,30/07/2020
+383,Baroda,Unjha,potato,local,FAQ,2239,1291,1258,1/1/2020
+384,Baroda,Tarapur,potato,hybrid,FAQ,1844,1871,2355,15/04/2020
+385,Mehsana,Tarapur,potato,hybrid,FAQ,1543,974,1640,25/12/2020
+386,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2460,1627,1900,30/07/2020
+387,Mehsana,Chhota udaypur,potato,local,FAQ,921,1207,2233,10/10/2020
+388,Mehsana,Bechraji,potato,hybrid,FAQ,1319,1952,1476,15/04/2020
+389,Baroda,Unjha,potato,hybrid,FAQ,1576,875,2001,15/04/2020
+390,Baroda,Bechraji,potato,hybrid,FAQ,1357,1032,2255,30/07/2020
+391,Baroda,Bechraji,potato,hybrid,FAQ,1255,2199,2391,15/04/2020
+392,Mehsana,Vadnagar,potato,local,FAQ,1178,2030,1616,25/12/2020
+393,Baroda,Chhota udaypur,potato,local,FAQ,1281,1339,1739,25/12/2020
+394,Mehsana,Vadnagar,potato,hybrid,FAQ,2177,1649,1716,15/04/2020
+395,Mehsana,Chhota udaypur,potato,local,FAQ,931,2008,1127,25/12/2020
+396,Baroda,Bechraji,potato,hybrid,FAQ,1481,1342,2461,15/04/2020
+397,Mehsana,Unjha,potato,hybrid,FAQ,906,1186,1048,25/12/2020
+398,Mehsana,Chhota udaypur,potato,hybrid,FAQ,944,2153,2455,30/07/2020
+399,Mehsana,Unjha,potato,hybrid,FAQ,2348,1428,1504,15/04/2020
+400,Baroda,Vadnagar,potato,hybrid,FAQ,1955,1944,1655,30/07/2020
+401,Mehsana,Chhota udaypur,potato,local,FAQ,1793,1273,1070,1/1/2020
+402,Baroda,Bechraji,potato,local,FAQ,1354,1841,2312,10/10/2020
+403,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1826,1516,1367,30/07/2020
+404,Baroda,Vadnagar,potato,hybrid,FAQ,1502,860,1253,25/12/2020
+405,Mehsana,Bechraji,potato,hybrid,FAQ,1022,1744,1052,25/12/2020
+406,Mehsana,Bechraji,potato,local,FAQ,1152,878,2281,10/10/2020
+407,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2060,1870,1916,15/04/2020
+408,Baroda,Tarapur,potato,hybrid,FAQ,1811,994,1478,15/04/2020
+409,Mehsana,Bechraji,potato,hybrid,FAQ,1038,1154,2303,30/07/2020
+410,Baroda,Unjha,potato,hybrid,FAQ,1110,1923,1243,1/1/2020
+411,Mehsana,Unjha,potato,local,FAQ,2327,1131,2116,30/07/2020
+412,Mehsana,Tarapur,potato,hybrid,FAQ,1072,2380,1788,30/07/2020
+413,Mehsana,Vadnagar,potato,hybrid,FAQ,2447,2111,1036,25/12/2020
+414,Mehsana,Unjha,potato,local,FAQ,1224,1717,1945,1/1/2020
+415,Mehsana,Tarapur,potato,local,FAQ,2283,1904,1438,25/12/2020
+416,Baroda,Bechraji,potato,hybrid,FAQ,1097,1236,1058,10/10/2020
+417,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1215,1345,1332,30/07/2020
+418,Mehsana,Vadnagar,potato,local,FAQ,1464,1885,2376,25/12/2020
+419,Baroda,Chhota udaypur,potato,local,FAQ,884,1838,2054,1/1/2020
+420,Baroda,Vadnagar,potato,local,FAQ,1246,813,2066,30/07/2020
+421,Baroda,Bechraji,potato,local,FAQ,2106,1423,889,30/07/2020
+422,Mehsana,Vadnagar,potato,local,FAQ,1984,1995,2399,30/07/2020
+423,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2193,1942,1333,10/10/2020
+424,Baroda,Tarapur,potato,hybrid,FAQ,2402,1544,1278,10/10/2020
+425,Baroda,Unjha,potato,hybrid,FAQ,1657,2481,1572,10/10/2020
+426,Baroda,Bechraji,potato,local,FAQ,1306,1309,1758,30/07/2020
+427,Baroda,Vadnagar,potato,local,FAQ,1276,2153,1140,25/12/2020
+428,Baroda,Tarapur,potato,local,FAQ,2029,1705,2044,1/1/2020
+429,Mehsana,Tarapur,potato,hybrid,FAQ,1663,1612,945,25/12/2020
+430,Mehsana,Chhota udaypur,potato,local,FAQ,1567,1729,1281,30/07/2020
+431,Baroda,Vadnagar,potato,local,FAQ,2169,2053,1115,25/12/2020
+432,Mehsana,Tarapur,potato,hybrid,FAQ,2320,1226,2236,1/1/2020
+433,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2154,2371,1557,1/1/2020
+434,Baroda,Unjha,potato,local,FAQ,1119,1403,1946,1/1/2020
+435,Mehsana,Tarapur,potato,hybrid,FAQ,1101,1661,2415,1/1/2020
+436,Baroda,Chhota udaypur,potato,local,FAQ,1254,1623,1307,1/1/2020
+437,Mehsana,Unjha,potato,hybrid,FAQ,1722,1473,2346,1/1/2020
+438,Mehsana,Bechraji,potato,local,FAQ,2006,1597,1150,25/12/2020
+439,Baroda,Unjha,potato,hybrid,FAQ,2489,2186,1466,15/04/2020
+440,Mehsana,Tarapur,potato,local,FAQ,2435,1856,1760,25/12/2020
+441,Baroda,Unjha,potato,hybrid,FAQ,1785,2005,1248,15/04/2020
+442,Mehsana,Vadnagar,potato,local,FAQ,2059,1596,2233,15/04/2020
+443,Mehsana,Unjha,potato,hybrid,FAQ,2210,1649,1586,25/12/2020
+444,Mehsana,Unjha,potato,local,FAQ,1600,1355,1708,15/04/2020
+445,Baroda,Bechraji,potato,hybrid,FAQ,1357,2079,1152,1/1/2020
+446,Baroda,Unjha,potato,local,FAQ,1767,1929,2179,25/12/2020
+447,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2395,843,2134,15/04/2020
+448,Baroda,Chhota udaypur,potato,local,FAQ,1809,1050,1811,30/07/2020
+449,Baroda,Unjha,potato,hybrid,FAQ,2083,1255,1085,30/07/2020
+450,Mehsana,Unjha,potato,hybrid,FAQ,2039,1973,1574,15/04/2020
+451,Baroda,Tarapur,potato,hybrid,FAQ,2073,839,2398,25/12/2020
+452,Baroda,Vadnagar,potato,local,FAQ,917,1004,1184,15/04/2020
+453,Baroda,Bechraji,potato,local,FAQ,2118,1898,1973,25/12/2020
+454,Baroda,Unjha,potato,local,FAQ,924,1318,1655,15/04/2020
+455,Baroda,Bechraji,potato,local,FAQ,1752,1289,2257,10/10/2020
+456,Baroda,Bechraji,potato,local,FAQ,1605,1752,2356,10/10/2020
+457,Baroda,Unjha,potato,hybrid,FAQ,1963,802,1325,1/1/2020
+458,Baroda,Tarapur,potato,hybrid,FAQ,1855,2183,1641,1/1/2020
+459,Mehsana,Bechraji,potato,hybrid,FAQ,1680,1730,1055,15/04/2020
+460,Baroda,Bechraji,potato,local,FAQ,1946,1467,2330,30/07/2020
+461,Baroda,Bechraji,potato,hybrid,FAQ,2250,1153,1969,15/04/2020
+462,Baroda,Tarapur,potato,hybrid,FAQ,855,1476,1560,1/1/2020
+463,Baroda,Bechraji,potato,hybrid,FAQ,1160,1698,1152,25/12/2020
+464,Baroda,Unjha,potato,local,FAQ,2290,953,1861,15/04/2020
+465,Baroda,Chhota udaypur,potato,local,FAQ,1520,1578,915,10/10/2020
+466,Baroda,Unjha,potato,local,FAQ,1926,1865,945,10/10/2020
+467,Mehsana,Unjha,potato,local,FAQ,1450,1339,1787,1/1/2020
+468,Mehsana,Unjha,potato,local,FAQ,1906,1503,1259,10/10/2020
+469,Mehsana,Chhota udaypur,potato,local,FAQ,1279,1504,1835,1/1/2020
+470,Mehsana,Chhota udaypur,potato,local,FAQ,2414,1889,1645,10/10/2020
+471,Mehsana,Bechraji,potato,local,FAQ,1400,873,1932,15/04/2020
+472,Mehsana,Vadnagar,potato,hybrid,FAQ,1101,929,1608,25/12/2020
+473,Baroda,Chhota udaypur,potato,local,FAQ,1595,1136,2160,15/04/2020
+474,Mehsana,Tarapur,potato,local,FAQ,1191,2066,2066,10/10/2020
+475,Mehsana,Unjha,potato,hybrid,FAQ,2248,896,1342,15/04/2020
+476,Mehsana,Bechraji,potato,local,FAQ,1435,1780,1681,15/04/2020
+477,Mehsana,Tarapur,potato,local,FAQ,1358,2156,2084,10/10/2020
+478,Mehsana,Bechraji,potato,local,FAQ,1212,2367,1068,10/10/2020
+479,Baroda,Vadnagar,potato,local,FAQ,1931,1511,1470,10/10/2020
+480,Mehsana,Unjha,potato,local,FAQ,2285,2077,1151,1/1/2020
+481,Baroda,Unjha,potato,hybrid,FAQ,1735,1593,906,25/12/2020
+482,Baroda,Vadnagar,potato,hybrid,FAQ,1550,1390,1036,15/04/2020
+483,Baroda,Bechraji,potato,local,FAQ,1459,1878,2307,30/07/2020
+484,Baroda,Vadnagar,potato,local,FAQ,1163,1507,917,25/12/2020
+485,Mehsana,Tarapur,potato,local,FAQ,907,1282,1239,1/1/2020
+486,Mehsana,Unjha,potato,local,FAQ,2466,1916,1787,10/10/2020
+487,Mehsana,Unjha,potato,local,FAQ,2180,1563,1871,25/12/2020
+488,Mehsana,Unjha,potato,hybrid,FAQ,1838,2173,1884,10/10/2020
+489,Mehsana,Tarapur,potato,hybrid,FAQ,1706,1443,2208,30/07/2020
+490,Baroda,Chhota udaypur,potato,hybrid,FAQ,1391,889,1217,30/07/2020
+491,Baroda,Vadnagar,potato,hybrid,FAQ,1728,1146,911,15/04/2020
+492,Mehsana,Vadnagar,potato,hybrid,FAQ,1697,1146,1922,1/1/2020
+493,Baroda,Unjha,potato,hybrid,FAQ,2077,2023,2446,10/10/2020
+494,Mehsana,Vadnagar,potato,hybrid,FAQ,1617,1311,2038,10/10/2020
+495,Baroda,Chhota udaypur,potato,local,FAQ,1756,1357,1292,1/1/2020
+496,Baroda,Bechraji,potato,local,FAQ,1206,2122,1354,1/1/2020
+497,Mehsana,Unjha,potato,hybrid,FAQ,1859,2353,2201,1/1/2020
+498,Mehsana,Unjha,potato,hybrid,FAQ,1223,2420,903,1/1/2020
+499,Baroda,Bechraji,potato,local,FAQ,1267,1757,2495,15/04/2020
+500,Baroda,Tarapur,potato,hybrid,FAQ,2064,1831,1507,30/07/2020
+501,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1148,2344,1065,10/10/2020
+502,Baroda,Tarapur,potato,local,FAQ,1388,2328,2432,10/10/2020
+503,Baroda,Bechraji,potato,hybrid,FAQ,2311,855,1575,15/04/2020
+504,Baroda,Chhota udaypur,potato,hybrid,FAQ,1202,1464,1507,25/12/2020
+505,Mehsana,Unjha,potato,hybrid,FAQ,2332,1513,2458,1/1/2020
+506,Baroda,Bechraji,potato,hybrid,FAQ,2481,1682,1642,15/04/2020
+507,Baroda,Bechraji,potato,local,FAQ,2126,1483,2207,10/10/2020
+508,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2158,2435,1054,25/12/2020
+509,Baroda,Bechraji,potato,local,FAQ,1794,1708,2305,30/07/2020
+510,Mehsana,Tarapur,potato,local,FAQ,2056,1827,1340,15/04/2020
+511,Baroda,Bechraji,potato,local,FAQ,1742,1334,2119,15/04/2020
+512,Mehsana,Tarapur,potato,local,FAQ,1714,1890,988,15/04/2020
+513,Baroda,Bechraji,potato,local,FAQ,1852,1656,1763,15/04/2020
+514,Baroda,Chhota udaypur,potato,hybrid,FAQ,2393,1820,1895,25/12/2020
+515,Mehsana,Unjha,potato,local,FAQ,1271,1192,1725,25/12/2020
+516,Baroda,Unjha,potato,hybrid,FAQ,1682,1164,1915,25/12/2020
+517,Mehsana,Chhota udaypur,potato,hybrid,FAQ,827,1560,1151,30/07/2020
+518,Baroda,Unjha,potato,hybrid,FAQ,1771,844,1190,15/04/2020
+519,Baroda,Unjha,potato,local,FAQ,1750,1306,2071,15/04/2020
+520,Baroda,Unjha,potato,hybrid,FAQ,2274,1945,2236,10/10/2020
+521,Mehsana,Vadnagar,potato,local,FAQ,1622,1613,1864,30/07/2020
+522,Baroda,Vadnagar,potato,hybrid,FAQ,1316,2335,1771,1/1/2020
+523,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2272,1269,1681,25/12/2020
+524,Baroda,Bechraji,potato,local,FAQ,1120,1099,1701,15/04/2020
+525,Baroda,Chhota udaypur,potato,local,FAQ,1392,2041,2165,30/07/2020
+526,Mehsana,Bechraji,potato,hybrid,FAQ,2003,919,918,30/07/2020
+527,Mehsana,Bechraji,potato,local,FAQ,2250,2027,1370,10/10/2020
+528,Mehsana,Vadnagar,potato,local,FAQ,849,1082,1294,15/04/2020
+529,Baroda,Tarapur,potato,hybrid,FAQ,1965,1001,1841,1/1/2020
+530,Baroda,Bechraji,potato,hybrid,FAQ,2346,1447,1728,10/10/2020
+531,Baroda,Unjha,potato,hybrid,FAQ,1012,894,1028,30/07/2020
+532,Baroda,Bechraji,potato,local,FAQ,1543,1670,1096,25/12/2020
+533,Baroda,Tarapur,potato,local,FAQ,1348,2152,1795,10/10/2020
+534,Mehsana,Tarapur,potato,hybrid,FAQ,1179,1487,1313,1/1/2020
+535,Baroda,Unjha,potato,hybrid,FAQ,1813,1172,1996,1/1/2020
+536,Mehsana,Unjha,potato,hybrid,FAQ,2214,1906,1487,15/04/2020
+537,Baroda,Bechraji,potato,hybrid,FAQ,1872,2312,1055,30/07/2020
+538,Baroda,Bechraji,potato,local,FAQ,1710,1884,1469,10/10/2020
+539,Baroda,Chhota udaypur,potato,hybrid,FAQ,1455,2053,2300,30/07/2020
+540,Baroda,Vadnagar,potato,local,FAQ,1245,1992,1971,1/1/2020
+541,Baroda,Chhota udaypur,potato,local,FAQ,1093,947,1646,1/1/2020
+542,Baroda,Tarapur,potato,hybrid,FAQ,1303,1468,1535,25/12/2020
+543,Mehsana,Unjha,potato,hybrid,FAQ,1423,1053,1093,30/07/2020
+544,Mehsana,Unjha,potato,local,FAQ,1290,2213,1807,30/07/2020
+545,Baroda,Tarapur,potato,hybrid,FAQ,1981,1436,858,15/04/2020
+546,Mehsana,Unjha,potato,local,FAQ,1236,2475,1478,10/10/2020
+547,Baroda,Vadnagar,potato,hybrid,FAQ,886,1257,1128,10/10/2020
+548,Baroda,Bechraji,potato,local,FAQ,2495,1228,1932,30/07/2020
+549,Mehsana,Bechraji,potato,hybrid,FAQ,1201,2148,2183,25/12/2020
+550,Baroda,Bechraji,potato,local,FAQ,986,1039,933,25/12/2020
+551,Mehsana,Tarapur,potato,local,FAQ,1604,1473,2019,10/10/2020
+552,Mehsana,Bechraji,potato,local,FAQ,1877,1422,1175,30/07/2020
+553,Baroda,Chhota udaypur,potato,hybrid,FAQ,2451,2222,2094,30/07/2020
+554,Mehsana,Bechraji,potato,local,FAQ,1201,1131,1575,1/1/2020
+555,Baroda,Bechraji,potato,local,FAQ,1848,2471,1564,30/07/2020
+556,Baroda,Chhota udaypur,potato,local,FAQ,1042,1073,1936,10/10/2020
+557,Mehsana,Unjha,potato,hybrid,FAQ,2330,1299,1269,30/07/2020
+558,Baroda,Bechraji,potato,local,FAQ,1635,965,805,25/12/2020
+559,Baroda,Unjha,potato,local,FAQ,879,947,1391,15/04/2020
+560,Mehsana,Bechraji,potato,local,FAQ,1525,1373,2062,15/04/2020
+561,Mehsana,Bechraji,potato,local,FAQ,1923,1495,2165,25/12/2020
+562,Baroda,Bechraji,potato,hybrid,FAQ,2235,2393,1390,10/10/2020
+563,Mehsana,Bechraji,potato,hybrid,FAQ,2436,1879,1247,25/12/2020
+564,Baroda,Bechraji,potato,local,FAQ,2134,1098,1932,25/12/2020
+565,Baroda,Bechraji,potato,hybrid,FAQ,1681,1923,1297,10/10/2020
+566,Mehsana,Unjha,potato,hybrid,FAQ,1639,1886,952,30/07/2020
+567,Mehsana,Vadnagar,potato,hybrid,FAQ,1989,1624,2066,10/10/2020
+568,Mehsana,Bechraji,potato,hybrid,FAQ,2262,1998,2350,1/1/2020
+569,Mehsana,Vadnagar,potato,hybrid,FAQ,2307,2083,1220,25/12/2020
+570,Baroda,Bechraji,potato,hybrid,FAQ,2018,2425,2165,30/07/2020
+571,Mehsana,Vadnagar,potato,hybrid,FAQ,927,1524,2229,1/1/2020
+572,Mehsana,Bechraji,potato,local,FAQ,1204,1889,1703,1/1/2020
+573,Baroda,Vadnagar,potato,local,FAQ,1873,2367,1937,25/12/2020
+574,Baroda,Unjha,potato,local,FAQ,1658,1355,2500,10/10/2020
+575,Baroda,Tarapur,potato,hybrid,FAQ,826,2129,1645,25/12/2020
+576,Baroda,Unjha,potato,local,FAQ,1253,2356,1305,25/12/2020
+577,Mehsana,Vadnagar,potato,hybrid,FAQ,2053,1235,1098,25/12/2020
+578,Baroda,Tarapur,potato,local,FAQ,2396,2309,852,30/07/2020
+579,Baroda,Vadnagar,potato,local,FAQ,2161,1958,2414,15/04/2020
+580,Mehsana,Bechraji,potato,hybrid,FAQ,1843,2026,1392,1/1/2020
+581,Baroda,Chhota udaypur,potato,hybrid,FAQ,1066,2130,1403,30/07/2020
+582,Baroda,Unjha,potato,hybrid,FAQ,1139,1752,846,30/07/2020
+583,Baroda,Tarapur,potato,local,FAQ,1243,1619,2379,10/10/2020
+584,Mehsana,Chhota udaypur,potato,local,FAQ,1162,1974,2181,15/04/2020
+585,Baroda,Vadnagar,potato,hybrid,FAQ,930,2434,1467,25/12/2020
+586,Baroda,Vadnagar,potato,local,FAQ,2143,1521,1177,1/1/2020
+587,Baroda,Vadnagar,potato,local,FAQ,1751,1299,2184,25/12/2020
+588,Baroda,Tarapur,potato,local,FAQ,2127,2079,1759,30/07/2020
+589,Baroda,Vadnagar,potato,local,FAQ,1876,2458,2078,10/10/2020
+590,Mehsana,Vadnagar,potato,hybrid,FAQ,1503,1837,940,15/04/2020
+591,Mehsana,Chhota udaypur,potato,local,FAQ,994,2111,1285,1/1/2020
+592,Baroda,Bechraji,potato,hybrid,FAQ,1076,1586,1886,30/07/2020
+593,Baroda,Unjha,potato,hybrid,FAQ,2117,1872,2013,10/10/2020
+594,Mehsana,Chhota udaypur,potato,local,FAQ,1065,2193,1551,1/1/2020
+595,Mehsana,Bechraji,potato,hybrid,FAQ,1707,2369,2163,15/04/2020
+596,Mehsana,Vadnagar,potato,hybrid,FAQ,1104,1616,1717,25/12/2020
+597,Baroda,Bechraji,potato,local,FAQ,2208,1453,1109,1/1/2020
+598,Baroda,Unjha,potato,local,FAQ,1555,2061,2241,25/12/2020
+599,Baroda,Chhota udaypur,potato,hybrid,FAQ,2166,2061,920,1/1/2020
+600,Baroda,Chhota udaypur,potato,local,FAQ,1550,973,1104,30/07/2020
+601,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1769,2161,1173,1/1/2020
+602,Baroda,Unjha,potato,local,FAQ,2238,825,1696,25/12/2020
+603,Baroda,Vadnagar,potato,hybrid,FAQ,1405,884,1234,10/10/2020
+604,Mehsana,Tarapur,potato,local,FAQ,2065,2300,1208,25/12/2020
+605,Mehsana,Vadnagar,potato,hybrid,FAQ,979,1086,1888,30/07/2020
+606,Mehsana,Vadnagar,potato,local,FAQ,1851,2187,1203,10/10/2020
+607,Baroda,Vadnagar,potato,local,FAQ,2314,1104,2374,30/07/2020
+608,Baroda,Unjha,potato,local,FAQ,1529,1176,1094,10/10/2020
+609,Mehsana,Tarapur,potato,local,FAQ,1513,1576,2349,25/12/2020
+610,Baroda,Tarapur,potato,hybrid,FAQ,2085,1924,2012,10/10/2020
+611,Mehsana,Bechraji,potato,hybrid,FAQ,2290,841,1948,30/07/2020
+612,Mehsana,Vadnagar,potato,local,FAQ,2312,1634,2428,25/12/2020
+613,Baroda,Unjha,potato,hybrid,FAQ,943,2300,1638,30/07/2020
+614,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1717,1367,1184,30/07/2020
+615,Baroda,Tarapur,potato,local,FAQ,2449,2238,2487,15/04/2020
+616,Mehsana,Unjha,potato,hybrid,FAQ,2407,1499,1628,10/10/2020
+617,Baroda,Bechraji,potato,local,FAQ,1437,2436,2331,1/1/2020
+618,Mehsana,Unjha,potato,hybrid,FAQ,2228,1446,1316,30/07/2020
+619,Baroda,Unjha,potato,local,FAQ,1298,2448,1266,15/04/2020
+620,Mehsana,Bechraji,potato,local,FAQ,1064,1764,1719,1/1/2020
+621,Mehsana,Unjha,potato,local,FAQ,2407,2166,1800,15/04/2020
+622,Mehsana,Vadnagar,potato,hybrid,FAQ,2040,1264,2210,10/10/2020
+623,Mehsana,Unjha,potato,local,FAQ,1847,884,1823,30/07/2020
+624,Baroda,Bechraji,potato,local,FAQ,1643,2280,1390,15/04/2020
+625,Mehsana,Tarapur,potato,local,FAQ,2242,1368,2210,30/07/2020
+626,Baroda,Unjha,potato,hybrid,FAQ,913,1090,2136,15/04/2020
+627,Baroda,Bechraji,potato,hybrid,FAQ,1137,1958,1100,15/04/2020
+628,Baroda,Chhota udaypur,potato,local,FAQ,1289,2056,2067,25/12/2020
+629,Mehsana,Chhota udaypur,potato,local,FAQ,1317,1368,856,1/1/2020
+630,Mehsana,Bechraji,potato,local,FAQ,1667,2205,872,10/10/2020
+631,Mehsana,Vadnagar,potato,local,FAQ,1615,1094,1369,10/10/2020
+632,Baroda,Bechraji,potato,hybrid,FAQ,2328,2038,919,25/12/2020
+633,Mehsana,Tarapur,potato,local,FAQ,2465,1484,2077,10/10/2020
+634,Baroda,Bechraji,potato,local,FAQ,2027,925,2360,10/10/2020
+635,Baroda,Unjha,potato,hybrid,FAQ,977,1106,1144,15/04/2020
+636,Baroda,Bechraji,potato,local,FAQ,2010,950,1416,10/10/2020
+637,Baroda,Bechraji,potato,local,FAQ,925,1397,1660,30/07/2020
+638,Mehsana,Bechraji,potato,local,FAQ,2104,1748,800,1/1/2020
+639,Baroda,Bechraji,potato,hybrid,FAQ,1887,1442,962,30/07/2020
+640,Mehsana,Unjha,potato,hybrid,FAQ,988,1974,1699,30/07/2020
+641,Baroda,Vadnagar,potato,hybrid,FAQ,2167,2498,1721,25/12/2020
+642,Mehsana,Chhota udaypur,potato,local,FAQ,952,1637,1143,30/07/2020
+643,Mehsana,Unjha,potato,local,FAQ,1350,943,1528,25/12/2020
+644,Mehsana,Chhota udaypur,potato,local,FAQ,1143,1882,2041,1/1/2020
+645,Baroda,Unjha,potato,hybrid,FAQ,1441,1864,1639,30/07/2020
+646,Baroda,Tarapur,potato,hybrid,FAQ,1235,824,1640,25/12/2020
+647,Mehsana,Tarapur,potato,local,FAQ,2246,1155,1285,1/1/2020
+648,Baroda,Unjha,potato,hybrid,FAQ,1862,861,1694,1/1/2020
+649,Baroda,Chhota udaypur,potato,hybrid,FAQ,1784,2416,1500,15/04/2020
+650,Mehsana,Tarapur,potato,hybrid,FAQ,1197,841,2311,25/12/2020
+651,Mehsana,Unjha,potato,local,FAQ,1892,836,2339,10/10/2020
+652,Mehsana,Unjha,potato,local,FAQ,2061,1201,1142,30/07/2020
+653,Mehsana,Vadnagar,potato,local,FAQ,2388,813,1540,15/04/2020
+654,Baroda,Bechraji,potato,hybrid,FAQ,942,1598,1661,30/07/2020
+655,Baroda,Vadnagar,potato,local,FAQ,1190,2498,829,30/07/2020
+656,Baroda,Chhota udaypur,potato,hybrid,FAQ,2082,1340,1299,15/04/2020
+657,Baroda,Tarapur,potato,hybrid,FAQ,1110,1347,2335,10/10/2020
+658,Mehsana,Vadnagar,potato,hybrid,FAQ,1832,1268,2251,30/07/2020
+659,Mehsana,Tarapur,potato,local,FAQ,1534,2199,1874,10/10/2020
+660,Baroda,Unjha,potato,local,FAQ,1600,1421,1952,10/10/2020
+661,Mehsana,Tarapur,potato,hybrid,FAQ,1149,1679,821,15/04/2020
+662,Mehsana,Tarapur,potato,hybrid,FAQ,2129,1309,2256,1/1/2020
+663,Baroda,Bechraji,potato,local,FAQ,1187,1773,1837,15/04/2020
+664,Baroda,Bechraji,potato,local,FAQ,1355,930,1031,15/04/2020
+665,Baroda,Bechraji,potato,local,FAQ,2056,1468,2305,15/04/2020
+666,Baroda,Tarapur,potato,hybrid,FAQ,2393,1101,1144,10/10/2020
+667,Baroda,Tarapur,potato,hybrid,FAQ,1380,1998,1088,30/07/2020
+668,Baroda,Unjha,potato,hybrid,FAQ,2168,2460,1890,1/1/2020
+669,Baroda,Vadnagar,potato,local,FAQ,1878,919,1908,30/07/2020
+670,Baroda,Tarapur,potato,hybrid,FAQ,1027,2143,2224,10/10/2020
+671,Mehsana,Bechraji,potato,local,FAQ,975,1904,2252,1/1/2020
+672,Baroda,Unjha,potato,hybrid,FAQ,1944,1648,2241,1/1/2020
+673,Baroda,Tarapur,potato,local,FAQ,2090,1180,916,25/12/2020
+674,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2292,1798,1715,30/07/2020
+675,Baroda,Tarapur,potato,local,FAQ,1414,1251,1389,15/04/2020
+676,Mehsana,Vadnagar,potato,local,FAQ,1966,2200,2088,25/12/2020
+677,Mehsana,Unjha,potato,hybrid,FAQ,2028,936,802,30/07/2020
+678,Baroda,Bechraji,potato,hybrid,FAQ,808,2316,1646,25/12/2020
+679,Baroda,Unjha,potato,hybrid,FAQ,1394,1736,812,30/07/2020
+680,Baroda,Vadnagar,potato,hybrid,FAQ,2145,2327,1942,10/10/2020
+681,Mehsana,Bechraji,potato,hybrid,FAQ,1435,2322,2009,1/1/2020
+682,Baroda,Unjha,potato,hybrid,FAQ,956,896,865,10/10/2020
+683,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1261,1905,1851,10/10/2020
+684,Baroda,Unjha,potato,local,FAQ,978,909,889,10/10/2020
+685,Mehsana,Tarapur,potato,hybrid,FAQ,1166,2199,942,1/1/2020
+686,Mehsana,Chhota udaypur,potato,local,FAQ,1065,1707,1660,25/12/2020
+687,Baroda,Unjha,potato,hybrid,FAQ,1968,1132,1557,25/12/2020
+688,Baroda,Tarapur,potato,local,FAQ,1889,1840,1049,1/1/2020
+689,Baroda,Chhota udaypur,potato,local,FAQ,1458,1763,1674,1/1/2020
+690,Mehsana,Chhota udaypur,potato,local,FAQ,2034,1759,1661,30/07/2020
+691,Baroda,Tarapur,potato,local,FAQ,1319,1254,1368,30/07/2020
+692,Baroda,Chhota udaypur,potato,local,FAQ,1974,2499,2472,1/1/2020
+693,Baroda,Unjha,potato,hybrid,FAQ,1663,1437,1268,10/10/2020
+694,Baroda,Chhota udaypur,potato,local,FAQ,1088,2361,916,15/04/2020
+695,Baroda,Chhota udaypur,potato,hybrid,FAQ,2474,2230,1670,10/10/2020
+696,Mehsana,Vadnagar,potato,local,FAQ,1567,822,2436,30/07/2020
+697,Baroda,Vadnagar,potato,local,FAQ,1711,1654,1248,10/10/2020
+698,Baroda,Bechraji,potato,local,FAQ,2269,2008,801,25/12/2020
+699,Baroda,Chhota udaypur,potato,local,FAQ,2456,1956,2029,30/07/2020
+700,Mehsana,Bechraji,potato,local,FAQ,1829,1850,1591,10/10/2020
+701,Mehsana,Vadnagar,potato,local,FAQ,1052,934,2131,10/10/2020
+702,Mehsana,Tarapur,potato,hybrid,FAQ,859,2328,1921,10/10/2020
+703,Baroda,Chhota udaypur,potato,hybrid,FAQ,1414,1234,2345,15/04/2020
+704,Mehsana,Bechraji,potato,hybrid,FAQ,1547,1509,1674,10/10/2020
+705,Mehsana,Chhota udaypur,potato,local,FAQ,1554,832,1446,25/12/2020
+706,Mehsana,Tarapur,potato,local,FAQ,984,888,1253,10/10/2020
+707,Baroda,Chhota udaypur,potato,hybrid,FAQ,1684,2115,859,1/1/2020
+708,Baroda,Tarapur,potato,hybrid,FAQ,1578,1672,1441,30/07/2020
+709,Baroda,Bechraji,potato,hybrid,FAQ,1108,1807,951,15/04/2020
+710,Baroda,Vadnagar,potato,local,FAQ,1843,1444,979,30/07/2020
+711,Mehsana,Tarapur,potato,local,FAQ,1537,1319,1803,25/12/2020
+712,Baroda,Chhota udaypur,potato,local,FAQ,1087,1142,2005,25/12/2020
+713,Mehsana,Tarapur,potato,hybrid,FAQ,881,1333,1234,15/04/2020
+714,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1727,1471,1907,10/10/2020
+715,Baroda,Chhota udaypur,potato,hybrid,FAQ,2039,2222,1731,30/07/2020
+716,Mehsana,Unjha,potato,local,FAQ,2443,1241,2371,10/10/2020
+717,Baroda,Chhota udaypur,potato,hybrid,FAQ,1767,2073,2358,15/04/2020
+718,Mehsana,Chhota udaypur,potato,local,FAQ,2314,1905,1447,10/10/2020
+719,Mehsana,Unjha,potato,local,FAQ,1033,885,1315,30/07/2020
+720,Mehsana,Vadnagar,potato,hybrid,FAQ,1201,1443,1623,30/07/2020
+721,Baroda,Chhota udaypur,potato,local,FAQ,2251,1012,1090,30/07/2020
+722,Mehsana,Unjha,potato,hybrid,FAQ,2160,1270,1459,15/04/2020
+723,Mehsana,Unjha,potato,hybrid,FAQ,2127,1404,1644,25/12/2020
+724,Baroda,Unjha,potato,local,FAQ,1638,1123,1867,25/12/2020
+725,Mehsana,Chhota udaypur,potato,local,FAQ,1767,958,1025,15/04/2020
+726,Baroda,Bechraji,potato,local,FAQ,1544,1432,1826,15/04/2020
+727,Baroda,Chhota udaypur,potato,hybrid,FAQ,1449,1528,2208,15/04/2020
+728,Baroda,Bechraji,potato,local,FAQ,1187,969,1223,1/1/2020
+729,Mehsana,Vadnagar,potato,hybrid,FAQ,1669,2061,1505,30/07/2020
+730,Baroda,Chhota udaypur,potato,local,FAQ,1597,2026,1489,30/07/2020
+731,Baroda,Unjha,potato,hybrid,FAQ,1931,1589,1356,1/1/2020
+732,Mehsana,Bechraji,potato,hybrid,FAQ,1900,2477,1646,15/04/2020
+733,Baroda,Chhota udaypur,potato,hybrid,FAQ,1799,827,1588,25/12/2020
+734,Mehsana,Tarapur,potato,hybrid,FAQ,1728,1927,1872,30/07/2020
+735,Mehsana,Bechraji,potato,local,FAQ,1965,1931,2296,10/10/2020
+736,Mehsana,Tarapur,potato,local,FAQ,1219,2198,1664,30/07/2020
+737,Mehsana,Vadnagar,potato,local,FAQ,955,1820,2368,1/1/2020
+738,Baroda,Tarapur,potato,local,FAQ,897,1574,1584,25/12/2020
+739,Baroda,Vadnagar,potato,local,FAQ,1939,1121,1138,25/12/2020
+740,Baroda,Bechraji,potato,hybrid,FAQ,2156,1154,1530,30/07/2020
+741,Baroda,Vadnagar,potato,hybrid,FAQ,1210,808,959,25/12/2020
+742,Baroda,Tarapur,potato,hybrid,FAQ,1363,1979,2325,15/04/2020
+743,Mehsana,Bechraji,potato,local,FAQ,1394,1085,1752,10/10/2020
+744,Baroda,Vadnagar,potato,local,FAQ,2459,2292,1445,10/10/2020
+745,Baroda,Chhota udaypur,potato,local,FAQ,2043,1631,2097,10/10/2020
+746,Mehsana,Vadnagar,potato,hybrid,FAQ,2172,1257,1950,30/07/2020
+747,Baroda,Unjha,potato,local,FAQ,2332,2371,1280,15/04/2020
+748,Mehsana,Chhota udaypur,potato,local,FAQ,2277,913,1699,30/07/2020
+749,Mehsana,Unjha,potato,local,FAQ,1432,1518,1611,15/04/2020
+750,Mehsana,Unjha,potato,local,FAQ,1475,856,1351,25/12/2020
+751,Mehsana,Chhota udaypur,potato,local,FAQ,1225,1528,1709,1/1/2020
+752,Mehsana,Tarapur,potato,local,FAQ,1109,1898,1345,15/04/2020
+753,Baroda,Unjha,potato,hybrid,FAQ,1722,1769,1778,1/1/2020
+754,Mehsana,Tarapur,potato,local,FAQ,1381,932,1197,25/12/2020
+755,Mehsana,Unjha,potato,local,FAQ,1194,1275,863,15/04/2020
+756,Mehsana,Chhota udaypur,potato,local,FAQ,1173,1780,1176,15/04/2020
+757,Baroda,Bechraji,potato,hybrid,FAQ,1236,1625,1051,25/12/2020
+758,Mehsana,Chhota udaypur,potato,local,FAQ,1396,2054,2123,1/1/2020
+759,Baroda,Vadnagar,potato,hybrid,FAQ,1185,2445,1850,15/04/2020
+760,Baroda,Vadnagar,potato,local,FAQ,854,1685,842,15/04/2020
+761,Mehsana,Vadnagar,potato,local,FAQ,1301,889,1825,15/04/2020
+762,Baroda,Tarapur,potato,hybrid,FAQ,1889,1469,1824,25/12/2020
+763,Mehsana,Unjha,potato,hybrid,FAQ,2137,1619,1714,10/10/2020
+764,Baroda,Unjha,potato,hybrid,FAQ,1251,826,917,25/12/2020
+765,Baroda,Tarapur,potato,hybrid,FAQ,1958,2278,1496,1/1/2020
+766,Mehsana,Bechraji,potato,hybrid,FAQ,2020,1888,1132,10/10/2020
+767,Mehsana,Unjha,potato,local,FAQ,1725,2094,1460,10/10/2020
+768,Baroda,Unjha,potato,hybrid,FAQ,1698,1631,1946,1/1/2020
+769,Mehsana,Bechraji,potato,local,FAQ,2197,2458,2284,25/12/2020
+770,Baroda,Chhota udaypur,potato,local,FAQ,1001,2062,2088,15/04/2020
+771,Baroda,Bechraji,potato,hybrid,FAQ,2206,1196,2475,10/10/2020
+772,Baroda,Vadnagar,potato,local,FAQ,2057,1088,1072,1/1/2020
+773,Baroda,Unjha,potato,hybrid,FAQ,1268,2016,1933,10/10/2020
+774,Mehsana,Vadnagar,potato,local,FAQ,802,1115,1226,1/1/2020
+775,Baroda,Unjha,potato,hybrid,FAQ,1532,1946,2059,30/07/2020
+776,Mehsana,Chhota udaypur,potato,local,FAQ,1061,2266,881,1/1/2020
+777,Baroda,Vadnagar,potato,hybrid,FAQ,1912,1710,1846,1/1/2020
+778,Mehsana,Vadnagar,potato,hybrid,FAQ,2201,1029,2039,1/1/2020
+779,Mehsana,Vadnagar,potato,local,FAQ,1541,2439,1431,30/07/2020
+780,Baroda,Chhota udaypur,potato,local,FAQ,2378,2099,1998,25/12/2020
+781,Baroda,Bechraji,potato,local,FAQ,868,1215,1729,25/12/2020
+782,Mehsana,Chhota udaypur,potato,local,FAQ,1893,2303,1955,10/10/2020
+783,Mehsana,Tarapur,potato,hybrid,FAQ,1597,2396,2297,1/1/2020
+784,Mehsana,Bechraji,potato,local,FAQ,2344,1973,2435,1/1/2020
+785,Mehsana,Bechraji,potato,hybrid,FAQ,2294,1882,953,10/10/2020
+786,Baroda,Bechraji,potato,hybrid,FAQ,2308,1206,2402,25/12/2020
+787,Mehsana,Tarapur,potato,local,FAQ,1913,819,2095,10/10/2020
+788,Baroda,Vadnagar,potato,hybrid,FAQ,1138,2194,2296,1/1/2020
+789,Baroda,Vadnagar,potato,hybrid,FAQ,2308,1527,2266,25/12/2020
+790,Mehsana,Chhota udaypur,potato,local,FAQ,2149,1868,1155,15/04/2020
+791,Baroda,Bechraji,potato,hybrid,FAQ,947,1241,1446,15/04/2020
+792,Mehsana,Bechraji,potato,hybrid,FAQ,1482,935,1136,30/07/2020
+793,Mehsana,Vadnagar,potato,local,FAQ,1792,1964,1361,1/1/2020
+794,Mehsana,Tarapur,potato,local,FAQ,823,1336,1807,25/12/2020
+795,Baroda,Chhota udaypur,potato,hybrid,FAQ,1644,806,1879,15/04/2020
+796,Mehsana,Bechraji,potato,hybrid,FAQ,1431,916,992,10/10/2020
+797,Baroda,Tarapur,potato,hybrid,FAQ,945,1398,816,30/07/2020
+798,Mehsana,Tarapur,potato,hybrid,FAQ,2048,1669,1117,10/10/2020
+799,Mehsana,Vadnagar,potato,local,FAQ,2416,2268,1652,15/04/2020
+800,Mehsana,Vadnagar,potato,local,FAQ,1314,2418,1199,1/1/2020
+801,Baroda,Vadnagar,potato,local,FAQ,1402,1104,2391,25/12/2020
+802,Baroda,Tarapur,potato,hybrid,FAQ,1858,1532,1038,1/1/2020
+803,Mehsana,Vadnagar,potato,hybrid,FAQ,1563,1360,1591,15/04/2020
+804,Mehsana,Vadnagar,potato,hybrid,FAQ,1029,2235,2159,10/10/2020
+805,Baroda,Tarapur,potato,local,FAQ,2248,2454,1047,15/04/2020
+806,Baroda,Tarapur,potato,local,FAQ,2112,2065,1907,15/04/2020
+807,Baroda,Bechraji,potato,hybrid,FAQ,1372,1957,910,15/04/2020
+808,Mehsana,Tarapur,potato,hybrid,FAQ,2122,1484,1511,30/07/2020
+809,Mehsana,Tarapur,potato,hybrid,FAQ,1720,1944,2369,1/1/2020
+810,Baroda,Bechraji,potato,hybrid,FAQ,2310,2308,2391,1/1/2020
+811,Mehsana,Vadnagar,potato,hybrid,FAQ,1921,1380,1812,30/07/2020
+812,Baroda,Tarapur,potato,hybrid,FAQ,1595,2089,1969,15/04/2020
+813,Baroda,Vadnagar,potato,local,FAQ,1831,2350,2084,1/1/2020
+814,Mehsana,Chhota udaypur,potato,local,FAQ,2339,808,1462,1/1/2020
+815,Baroda,Chhota udaypur,potato,hybrid,FAQ,1682,1177,2400,25/12/2020
+816,Baroda,Tarapur,potato,hybrid,FAQ,2228,1469,1507,30/07/2020
+817,Mehsana,Bechraji,potato,local,FAQ,1276,1760,2113,25/12/2020
+818,Mehsana,Unjha,potato,hybrid,FAQ,1497,1947,1847,25/12/2020
+819,Mehsana,Chhota udaypur,potato,local,FAQ,1510,2013,2483,30/07/2020
+820,Mehsana,Tarapur,potato,local,FAQ,1845,1808,2116,10/10/2020
+821,Baroda,Unjha,potato,hybrid,FAQ,937,1562,1259,25/12/2020
+822,Mehsana,Bechraji,potato,hybrid,FAQ,2162,1793,1823,10/10/2020
+823,Mehsana,Tarapur,potato,hybrid,FAQ,2132,2334,1446,30/07/2020
+824,Baroda,Unjha,potato,hybrid,FAQ,1793,877,1452,10/10/2020
+825,Mehsana,Vadnagar,potato,hybrid,FAQ,2366,1057,958,1/1/2020
+826,Mehsana,Bechraji,potato,local,FAQ,1843,1253,2149,10/10/2020
+827,Baroda,Unjha,potato,hybrid,FAQ,1273,2363,1995,15/04/2020
+828,Baroda,Bechraji,potato,hybrid,FAQ,1229,1852,1655,10/10/2020
+829,Mehsana,Vadnagar,potato,local,FAQ,1709,2372,1849,25/12/2020
+830,Mehsana,Unjha,potato,hybrid,FAQ,1190,1780,1014,15/04/2020
+831,Baroda,Bechraji,potato,local,FAQ,1655,1880,1112,30/07/2020
+832,Mehsana,Bechraji,potato,hybrid,FAQ,1343,2468,2280,25/12/2020
+833,Baroda,Tarapur,potato,hybrid,FAQ,1728,2109,1199,1/1/2020
+834,Baroda,Unjha,potato,hybrid,FAQ,1921,944,1163,25/12/2020
+835,Baroda,Bechraji,potato,local,FAQ,1406,1729,1739,10/10/2020
+836,Baroda,Vadnagar,potato,hybrid,FAQ,1344,1604,1583,1/1/2020
+837,Baroda,Tarapur,potato,local,FAQ,2288,1007,2059,15/04/2020
+838,Mehsana,Chhota udaypur,potato,local,FAQ,1563,883,1978,15/04/2020
+839,Mehsana,Tarapur,potato,local,FAQ,850,802,1382,25/12/2020
+840,Mehsana,Tarapur,potato,local,FAQ,1736,1350,1624,10/10/2020
+841,Baroda,Unjha,potato,local,FAQ,1058,915,981,1/1/2020
+842,Mehsana,Vadnagar,potato,local,FAQ,1625,1035,1114,25/12/2020
+843,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1983,1361,2366,30/07/2020
+844,Mehsana,Unjha,potato,hybrid,FAQ,2296,1249,2085,30/07/2020
+845,Mehsana,Vadnagar,potato,local,FAQ,2070,2027,1358,25/12/2020
+846,Mehsana,Unjha,potato,hybrid,FAQ,1546,1755,1212,10/10/2020
+847,Mehsana,Vadnagar,potato,hybrid,FAQ,890,2120,1017,10/10/2020
+848,Baroda,Bechraji,potato,local,FAQ,1225,1793,1168,15/04/2020
+849,Baroda,Bechraji,potato,hybrid,FAQ,2122,1237,2345,15/04/2020
+850,Baroda,Unjha,potato,hybrid,FAQ,1510,1305,2062,1/1/2020
+851,Mehsana,Tarapur,potato,local,FAQ,2136,1713,870,15/04/2020
+852,Mehsana,Tarapur,potato,hybrid,FAQ,2391,2281,2493,15/04/2020
+853,Mehsana,Chhota udaypur,potato,hybrid,FAQ,802,1866,1784,25/12/2020
+854,Mehsana,Unjha,potato,hybrid,FAQ,1928,1440,959,1/1/2020
+855,Baroda,Tarapur,potato,local,FAQ,2012,1485,2136,25/12/2020
+856,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2184,1770,1964,1/1/2020
+857,Baroda,Unjha,potato,hybrid,FAQ,2385,1568,1240,25/12/2020
+858,Mehsana,Vadnagar,potato,hybrid,FAQ,813,2173,2058,25/12/2020
+859,Baroda,Chhota udaypur,potato,local,FAQ,2022,2177,844,15/04/2020
+860,Baroda,Chhota udaypur,potato,local,FAQ,1041,2308,1376,10/10/2020
+861,Mehsana,Chhota udaypur,potato,local,FAQ,873,1122,1409,25/12/2020
+862,Baroda,Chhota udaypur,potato,hybrid,FAQ,1396,1678,1980,30/07/2020
+863,Mehsana,Bechraji,potato,local,FAQ,2495,1519,1458,15/04/2020
+864,Baroda,Tarapur,potato,hybrid,FAQ,1464,1047,1840,10/10/2020
+865,Baroda,Tarapur,potato,hybrid,FAQ,1985,1539,1306,25/12/2020
+866,Baroda,Vadnagar,potato,hybrid,FAQ,1104,1265,992,1/1/2020
+867,Baroda,Vadnagar,potato,local,FAQ,1271,1940,1066,1/1/2020
+868,Baroda,Tarapur,potato,hybrid,FAQ,2486,1633,882,10/10/2020
+869,Mehsana,Bechraji,potato,hybrid,FAQ,1077,1180,1185,1/1/2020
+870,Mehsana,Vadnagar,potato,hybrid,FAQ,1555,1826,1841,10/10/2020
+871,Mehsana,Vadnagar,potato,hybrid,FAQ,1017,1472,1028,1/1/2020
+872,Mehsana,Chhota udaypur,potato,local,FAQ,2295,1753,2405,1/1/2020
+873,Mehsana,Vadnagar,potato,local,FAQ,1382,1113,1048,30/07/2020
+874,Mehsana,Vadnagar,potato,hybrid,FAQ,1528,2267,1176,1/1/2020
+875,Mehsana,Chhota udaypur,potato,local,FAQ,986,1015,1921,10/10/2020
+876,Mehsana,Unjha,potato,local,FAQ,1053,2159,2202,1/1/2020
+877,Mehsana,Unjha,potato,local,FAQ,1503,1045,1169,25/12/2020
+878,Baroda,Chhota udaypur,potato,local,FAQ,1874,1737,1481,10/10/2020
+879,Mehsana,Chhota udaypur,potato,local,FAQ,1640,1437,1568,30/07/2020
+880,Mehsana,Unjha,potato,local,FAQ,1719,2046,840,10/10/2020
+881,Mehsana,Unjha,potato,local,FAQ,1173,2154,1162,10/10/2020
+882,Baroda,Vadnagar,potato,hybrid,FAQ,2311,909,1320,15/04/2020
+883,Baroda,Vadnagar,potato,hybrid,FAQ,1315,1182,1296,30/07/2020
+884,Baroda,Vadnagar,potato,hybrid,FAQ,1867,1750,1996,30/07/2020
+885,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2154,944,1386,30/07/2020
+886,Baroda,Vadnagar,potato,local,FAQ,1862,2250,2381,30/07/2020
+887,Mehsana,Chhota udaypur,potato,local,FAQ,1957,940,1244,25/12/2020
+888,Mehsana,Unjha,potato,local,FAQ,2070,1839,1091,25/12/2020
+889,Baroda,Tarapur,potato,hybrid,FAQ,2017,1397,1033,25/12/2020
+890,Mehsana,Bechraji,potato,local,FAQ,1688,1755,2307,25/12/2020
+891,Mehsana,Chhota udaypur,potato,local,FAQ,2484,1443,1307,10/10/2020
+892,Mehsana,Tarapur,potato,local,FAQ,1220,1974,1403,10/10/2020
+893,Baroda,Bechraji,potato,local,FAQ,1958,1743,817,15/04/2020
+894,Baroda,Vadnagar,potato,hybrid,FAQ,1092,1546,830,10/10/2020
+895,Baroda,Chhota udaypur,potato,hybrid,FAQ,1553,2360,1673,10/10/2020
+896,Mehsana,Tarapur,potato,local,FAQ,2465,1408,2120,1/1/2020
+897,Mehsana,Bechraji,potato,hybrid,FAQ,2268,977,912,30/07/2020
+898,Mehsana,Unjha,potato,hybrid,FAQ,1382,2396,1195,25/12/2020
+899,Mehsana,Tarapur,potato,hybrid,FAQ,2051,1207,1298,25/12/2020
+900,Baroda,Bechraji,potato,hybrid,FAQ,2297,987,1342,10/10/2020
+901,Mehsana,Chhota udaypur,potato,local,FAQ,1192,2045,2418,1/1/2020
+902,Baroda,Tarapur,potato,hybrid,FAQ,1401,881,2331,30/07/2020
+903,Mehsana,Chhota udaypur,potato,local,FAQ,864,2452,1897,30/07/2020
+904,Baroda,Unjha,potato,local,FAQ,1541,2275,2355,1/1/2020
+905,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1536,2435,1175,15/04/2020
+906,Mehsana,Tarapur,potato,local,FAQ,935,2332,1416,1/1/2020
+907,Mehsana,Chhota udaypur,potato,hybrid,FAQ,2030,1697,1237,15/04/2020
+908,Mehsana,Chhota udaypur,potato,local,FAQ,1557,1825,885,10/10/2020
+909,Mehsana,Bechraji,potato,hybrid,FAQ,2162,967,2228,1/1/2020
+910,Mehsana,Bechraji,potato,hybrid,FAQ,1377,1870,2420,15/04/2020
+911,Baroda,Unjha,potato,hybrid,FAQ,2326,880,1246,30/07/2020
+912,Baroda,Bechraji,potato,hybrid,FAQ,1184,1615,1199,1/1/2020
+913,Mehsana,Bechraji,potato,local,FAQ,2087,1652,1622,15/04/2020
+914,Baroda,Unjha,potato,hybrid,FAQ,2359,1698,1095,25/12/2020
+915,Baroda,Unjha,potato,hybrid,FAQ,2278,1469,928,25/12/2020
+916,Baroda,Vadnagar,potato,local,FAQ,1618,1470,916,1/1/2020
+917,Mehsana,Unjha,potato,local,FAQ,1250,2175,2104,1/1/2020
+918,Mehsana,Tarapur,potato,local,FAQ,856,2382,1311,1/1/2020
+919,Mehsana,Vadnagar,potato,hybrid,FAQ,948,2473,1013,15/04/2020
+920,Mehsana,Chhota udaypur,potato,local,FAQ,2026,871,2245,10/10/2020
+921,Mehsana,Vadnagar,potato,hybrid,FAQ,1578,1266,2009,1/1/2020
+922,Baroda,Bechraji,potato,local,FAQ,1716,2283,1001,25/12/2020
+923,Mehsana,Tarapur,potato,hybrid,FAQ,2290,1349,2488,25/12/2020
+924,Baroda,Bechraji,potato,hybrid,FAQ,1468,1918,1865,10/10/2020
+925,Mehsana,Vadnagar,potato,local,FAQ,1147,2467,1921,15/04/2020
+926,Baroda,Bechraji,potato,hybrid,FAQ,1580,1936,1438,15/04/2020
+927,Mehsana,Chhota udaypur,potato,local,FAQ,819,1317,1415,10/10/2020
+928,Mehsana,Tarapur,potato,hybrid,FAQ,2332,2391,1411,30/07/2020
+929,Baroda,Bechraji,potato,hybrid,FAQ,1968,1248,1686,30/07/2020
+930,Mehsana,Tarapur,potato,hybrid,FAQ,1162,1984,1838,30/07/2020
+931,Mehsana,Tarapur,potato,hybrid,FAQ,942,2405,1888,10/10/2020
+932,Baroda,Tarapur,potato,local,FAQ,803,1004,1454,25/12/2020
+933,Baroda,Chhota udaypur,potato,local,FAQ,2009,1574,2083,15/04/2020
+934,Mehsana,Unjha,potato,local,FAQ,1891,1152,831,25/12/2020
+935,Baroda,Bechraji,potato,local,FAQ,2006,1389,1682,30/07/2020
+936,Baroda,Tarapur,potato,hybrid,FAQ,2410,2225,1054,25/12/2020
+937,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1623,815,2266,30/07/2020
+938,Baroda,Vadnagar,potato,hybrid,FAQ,2099,1141,1253,1/1/2020
+939,Baroda,Vadnagar,potato,hybrid,FAQ,934,2303,2398,25/12/2020
+940,Baroda,Tarapur,potato,hybrid,FAQ,2340,1310,1043,15/04/2020
+941,Mehsana,Bechraji,potato,hybrid,FAQ,2252,1736,847,25/12/2020
+942,Baroda,Unjha,potato,hybrid,FAQ,1970,2481,2437,25/12/2020
+943,Mehsana,Bechraji,potato,hybrid,FAQ,2160,1202,1773,15/04/2020
+944,Mehsana,Tarapur,potato,hybrid,FAQ,2499,1253,1396,25/12/2020
+945,Mehsana,Unjha,potato,hybrid,FAQ,2389,1338,2435,30/07/2020
+946,Baroda,Chhota udaypur,potato,local,FAQ,973,1931,1285,30/07/2020
+947,Baroda,Vadnagar,potato,hybrid,FAQ,1304,1315,1891,30/07/2020
+948,Mehsana,Vadnagar,potato,local,FAQ,1507,866,916,30/07/2020
+949,Mehsana,Bechraji,potato,local,FAQ,969,1468,2458,15/04/2020
+950,Baroda,Unjha,potato,hybrid,FAQ,2469,1568,1313,10/10/2020
+951,Mehsana,Unjha,potato,hybrid,FAQ,2022,1624,1316,1/1/2020
+952,Mehsana,Unjha,potato,local,FAQ,886,879,833,25/12/2020
+953,Baroda,Chhota udaypur,potato,local,FAQ,1380,2021,859,30/07/2020
+954,Baroda,Chhota udaypur,potato,local,FAQ,2489,1047,1864,1/1/2020
+955,Baroda,Chhota udaypur,potato,local,FAQ,1316,1455,2224,25/12/2020
+956,Mehsana,Chhota udaypur,potato,local,FAQ,2404,1172,818,10/10/2020
+957,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1641,2022,809,1/1/2020
+958,Mehsana,Vadnagar,potato,hybrid,FAQ,983,1245,1475,15/04/2020
+959,Mehsana,Vadnagar,potato,hybrid,FAQ,1692,1728,1825,1/1/2020
+960,Baroda,Bechraji,potato,local,FAQ,2220,1245,1178,10/10/2020
+961,Baroda,Vadnagar,potato,hybrid,FAQ,1411,2344,2298,25/12/2020
+962,Baroda,Bechraji,potato,local,FAQ,898,1719,1112,1/1/2020
+963,Mehsana,Vadnagar,potato,local,FAQ,1566,2398,2209,10/10/2020
+964,Baroda,Unjha,potato,hybrid,FAQ,1605,929,1587,30/07/2020
+965,Baroda,Tarapur,potato,hybrid,FAQ,2292,1443,1896,15/04/2020
+966,Mehsana,Tarapur,potato,hybrid,FAQ,2346,2350,2303,15/04/2020
+967,Baroda,Chhota udaypur,potato,local,FAQ,2147,1254,1682,1/1/2020
+968,Baroda,Tarapur,potato,local,FAQ,1844,2373,1124,1/1/2020
+969,Baroda,Unjha,potato,local,FAQ,958,946,1293,1/1/2020
+970,Mehsana,Chhota udaypur,potato,local,FAQ,831,2170,2149,25/12/2020
+971,Mehsana,Unjha,potato,local,FAQ,1127,1053,1550,25/12/2020
+972,Mehsana,Unjha,potato,hybrid,FAQ,1554,1645,1132,25/12/2020
+973,Baroda,Chhota udaypur,potato,hybrid,FAQ,1882,1027,1316,1/1/2020
+974,Mehsana,Vadnagar,potato,hybrid,FAQ,2240,1020,1777,1/1/2020
+975,Baroda,Chhota udaypur,potato,hybrid,FAQ,2159,1738,1948,30/07/2020
+976,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1464,944,1058,10/10/2020
+977,Mehsana,Unjha,potato,local,FAQ,1194,1059,1194,15/04/2020
+978,Baroda,Vadnagar,potato,hybrid,FAQ,2293,1222,1847,15/04/2020
+979,Baroda,Unjha,potato,hybrid,FAQ,1427,916,950,15/04/2020
+980,Baroda,Tarapur,potato,local,FAQ,992,1535,818,10/10/2020
+981,Mehsana,Tarapur,potato,hybrid,FAQ,894,2451,938,25/12/2020
+982,Baroda,Tarapur,potato,local,FAQ,1290,2116,1796,15/04/2020
+983,Mehsana,Chhota udaypur,potato,local,FAQ,2499,2356,2402,25/12/2020
+984,Mehsana,Bechraji,potato,local,FAQ,834,1671,1199,10/10/2020
+985,Mehsana,Vadnagar,potato,local,FAQ,1505,1444,1196,10/10/2020
+986,Mehsana,Vadnagar,potato,local,FAQ,1088,1906,1800,30/07/2020
+987,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1318,1613,2227,30/07/2020
+988,Baroda,Unjha,potato,hybrid,FAQ,1334,922,2280,1/1/2020
+989,Mehsana,Tarapur,potato,local,FAQ,2011,2225,2011,25/12/2020
+990,Baroda,Chhota udaypur,potato,hybrid,FAQ,902,1605,2479,25/12/2020
+991,Baroda,Tarapur,potato,hybrid,FAQ,1291,1366,2427,15/04/2020
+992,Baroda,Chhota udaypur,potato,local,FAQ,2399,2333,976,30/07/2020
+993,Mehsana,Bechraji,potato,local,FAQ,1633,1790,1618,30/07/2020
+994,Baroda,Bechraji,potato,hybrid,FAQ,818,1373,964,30/07/2020
+995,Baroda,Unjha,potato,local,FAQ,916,1282,1683,10/10/2020
+996,Mehsana,Tarapur,potato,hybrid,FAQ,2434,961,1979,30/07/2020
+997,Baroda,Chhota udaypur,potato,hybrid,FAQ,1855,982,1310,25/12/2020
+998,Mehsana,Unjha,potato,hybrid,FAQ,1660,1665,1253,1/1/2020
+999,Mehsana,Chhota udaypur,potato,hybrid,FAQ,1512,2094,2498,1/1/2020
+1000,Mehsana,Bechraji,potato,hybrid,FAQ,2415,1703,1055,30/07/2020
