@@ -26,4 +26,8 @@ The system helps **farmers, policymakers, and businesses** make data-driven deci
 - **SQL** for database queries  
 
 
+---
 
+## Project Directory
+- CPP_DB.csv : Database
+- cpp_final.py : Code file
